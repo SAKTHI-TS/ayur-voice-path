@@ -22,6 +22,7 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          hover: "hsl(var(--primary-hover))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -56,6 +57,22 @@ export default {
           "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
+        },
+        // Ayurvedic theme extensions
+        forest: {
+          50: "hsl(150 50% 95%)",
+          100: "hsl(150 40% 85%)",
+          500: "hsl(var(--primary))",
+          600: "hsl(var(--primary-hover))",
+        },
+        earth: {
+          50: "hsl(35 30% 95%)",
+          100: "hsl(35 25% 85%)",
+          200: "hsl(var(--secondary))",
+        },
+        gold: {
+          400: "hsl(var(--accent))",
+          500: "hsl(45 80% 65%)",
         },
       },
       borderRadius: {
